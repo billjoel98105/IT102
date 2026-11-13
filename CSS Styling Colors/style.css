@@ -8,9 +8,7 @@ h2 {
 
 p { 
     color: blue;
-    background-color: black; /* Black background */
-    margin: 4px 2px;
-    border: 1px solid red; /* Red border */
+    background-color: black;
 
 }       
 
