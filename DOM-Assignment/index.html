@@ -1,0 +1,49 @@
+ <!--Contains the textboxes, button, headings, and output elements.
+     The textboxes are used to input the first name, last name, and favorite programming language.
+     The button is used to trigger the display of the input values.
+     The output element is used to display the concatenated result of the input values.-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Name Display</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>First Name:</h1>
+    <input
+        type="text"
+        id="firstnameInput"
+        placeholder="Type your first name"
+    >
+
+    <h2>Last Name:</h2>
+    <input
+        type="text"
+        id="lastNameInput"
+        placeholder="Type your last name"
+    >
+
+    <h3>Favorite Programming Language:</h3>
+    <input
+        type="text"
+        id="languageInput"
+        placeholder="Type your favorite programming language"
+    >
+
+    <br><br>
+
+    <button id="displayButton">
+        Submit
+    </button>
+
+    <h2 id="output"></h2>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

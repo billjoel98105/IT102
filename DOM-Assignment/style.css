@@ -1,0 +1,41 @@
+
+/* Contains the styling for the HTML elements in the document.
+    The body element is styled with a background color, font family, text alignment, and padding.
+    The input elements are styled with padding, font size, margin, width, and max-width.
+    The button element is styled with padding, font size, cursor, background color, text color, border, and border radius.
+    The button:hover pseudo-class is styled with a different background color for hover effect.
+    The output element is styled with text color and margin-top. */
+     
+body {
+    background-color: #e6f0ff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 100px;
+}
+
+input {
+    padding: 12px;
+    font-size: 18px;
+    margin: 8px;
+    width: 300px;
+    max-width: 80%;
+}
+
+button {
+    padding: 12px 20px;
+    font-size: 18px;
+    cursor: pointer;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: darkblue;
+}
+
+#output {
+    color: darkblue;
+    margin-top: 30px;
+}
